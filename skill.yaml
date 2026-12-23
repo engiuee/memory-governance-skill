@@ -1,0 +1,5 @@
+name: "memory_governance"
+title: "Memory Governance 長期記憶治理"
+description: "Govern an agent's long-term Markdown memory in three layers, one-line injected index, always-on guardrails, and on-demand detail files, with a weekly propose-only GC audit."
+category: "Work and knowledge"
+include_in_prompt: true
